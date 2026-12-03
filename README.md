@@ -1,9 +1,6 @@
-- 👋 Hi, I’m @TheSkyrimLegend
+- 👋 Hi, I’m @jstojan
 - 👀 I’m interested in cybersecurity
 - 🌱 I’m currently learning Python and information security
-- 💞️ I’m looking to collaborate on various projects
-- 📫 How to reach me ...
-- 😄 Pronouns: ...
 - ⚡ Fun fact: I'm into basketball
 
 <!---
